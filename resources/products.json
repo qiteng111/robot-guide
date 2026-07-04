@@ -1,0 +1,443 @@
+[
+  {
+    "name": "空调",
+    "id": "cat_001",
+    "description": "海尔空调主打高能效与静音舒适，覆盖挂机与柜机多种类型。具备远程智控、自清洁、光感护眠等智能功能，兼顾节能、省电与健康空气体验，适配不同居室面积。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_001",
+        "name": "静悦挂机空调",
+        "brand": "海尔",
+        "price": "2049元",
+        "model": "KFR-35GW/01KMC81U1",
+        "type": "壁挂式",
+        "cooling_capacity": "3500瓦",
+        "cooling_power": "810瓦",
+        "heating_capacity": "5000瓦",
+        "heating_power": "1245瓦",
+        "energy_efficiency_ratio": "5.28",
+        "energy_efficiency_rating": "新一级能效",
+        "recirculated_air_volume": "700立方米每小时",
+        "indoor_unit_dimensions": "865毫米乘300毫米乘190毫米",
+        "outdoor_unit_dimensions": "820毫米乘550毫米乘325毫米",
+        "net_weight_of_indoor_unit": "9.5千克",
+        "net_weight_of_outdoor_unit": "24千克",
+        "usable_area": "16到20平方米",
+        "features": [
+          "省电",
+          "制热快",
+          "大风量",
+          "远程智控",
+          "低噪",
+          "光感护眠",
+          "自洁净"
+        ]
+      },
+      {
+        "id": "prod_002",
+        "name": "新风挂机空调",
+        "brand": "海尔",
+        "price": "2399元",
+        "model": "KFR-35GW/B4AFA81U1",
+        "type": "壁挂式",
+        "cooling_capacity": "3500瓦",
+        "cooling_power": "840瓦",
+        "heating_capacity": "5100瓦",
+        "heating_power": "1280瓦",
+        "energy_efficiency_ratio": "5.28",
+        "energy_efficiency_rating": "一级变频",
+        "recirculated_air_volume": "700立方米每小时",
+        "indoor_unit_dimensions": "965毫米乘305毫米乘205毫米",
+        "outdoor_unit_dimensions": "820毫米乘550毫米乘325毫米",
+        "net_weight_of_indoor_unit": "12.5千克",
+        "net_weight_of_outdoor_unit": "27千克",
+        "usable_area": "16到20平方米",
+        "features": [
+          "双动力新风",
+          "出风洁净",
+          "免打孔安装",
+          "送风温度恒定",
+          "远程智控",
+          "低噪"
+        ]
+      },
+      {
+        "id": "prod_003",
+        "name": "净畅挂机空调",
+        "brand": "海尔",
+        "price": "1988元",
+        "model": "KFR-35GW/B1KPC81U1",
+        "type": "壁挂式",
+        "cooling_capacity": "3500瓦",
+        "cooling_power": "810瓦",
+        "heating_capacity": "5000瓦",
+        "heating_power": "1245瓦",
+        "energy_efficiency_ratio": "5.28",
+        "energy_efficiency_rating": "新一级能效",
+        "recirculated_air_volume": "700立方米每小时",
+        "indoor_unit_dimensions": "865毫米乘300毫米乘190毫米",
+        "outdoor_unit_dimensions": "820毫米乘550毫米乘325毫米",
+        "net_weight_of_indoor_unit": "10千克",
+        "net_weight_of_outdoor_unit": "27千克",
+        "usable_area": "16到20平方米",
+        "features": [
+          "简约",
+          "地毯式送风",
+          "远程智控",
+          "低噪",
+          "独立除湿",
+          "除菌自洁净"
+        ]
+      },
+      {
+        "id": "prod_004",
+        "name": "静悦立式柜机空调",
+        "brand": "海尔",
+        "price": "4479元",
+        "model": "KFR-72LW/28KCA81U1",
+        "type": "立柜式",
+        "cooling_capacity": "7200瓦",
+        "cooling_power": "1980瓦",
+        "heating_capacity": "9600瓦",
+        "heating_power": "2970瓦",
+        "energy_efficiency_ratio": "4.46",
+        "energy_efficiency_rating": "新一级能效",
+        "recirculated_air_volume": "1510立方米每小时",
+        "indoor_unit_dimensions": "416毫米乘433毫米乘1810毫米",
+        "outdoor_unit_dimensions": "889毫米乘355毫米乘643毫米",
+        "net_weight_of_indoor_unit": "27千克",
+        "net_weight_of_outdoor_unit": "37千克",
+        "usable_area": "30到40平方米",
+        "features": [
+          "大风量",
+          "宽温启动",
+          "省电",
+          "立体送风",
+          "出风洁净",
+          "远程智控",
+          "低噪"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "冰箱",
+    "id": "cat_002",
+    "description": "海尔冰箱以节能变频与大容量保鲜为核心，采用风冷无霜设计，抗菌净味、冷冻力强，兼具空间利用率高与持久耐用的家用特性，满足多样储鲜需求。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_005",
+        "name": "616升双开门家用一级超薄风冷无霜冰箱",
+        "brand": "海尔",
+        "price": "2249元",
+        "model": "BCD-616WGHSSEDC9",
+        "type": "对开门",
+        "total_capacity": "616升",
+        "freezer_capacity": "223升",
+        "variable_temperature_zone_capacity": "0升",
+        "refrigerator_capacity": "393升",
+        "cooling_method": "风冷",
+        "control_method": "电脑",
+        "freezing_capacity": "8.5千克每12小时",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "total_power_consumption": "0.95千瓦时每24小时",
+        "energy_efficiency": "一级",
+        "compressor_type": "变频",
+        "noise_level": "37分贝",
+        "dimensions": "716毫米乘905毫米乘1775毫米",
+        "features": [
+          "大容量",
+          "抗菌除异味",
+          "大冷冻力",
+          "多路送风",
+          "自动悬停",
+          "省电",
+          "隐藏式把手"
+        ]
+      },
+      {
+        "id": "prod_006",
+        "name": "Leader218升健康节能保鲜三门冰箱",
+        "brand": "海尔",
+        "price": "1380元",
+        "model": "BCD-218WLDPPU1",
+        "type": "三门",
+        "total_capacity": "218升",
+        "freezer_capacity": "71升",
+        "variable_temperature_zone_capacity": "29升",
+        "refrigerator_capacity": "118升",
+        "cooling_method": "风冷",
+        "control_method": "电脑",
+        "freezing_capacity": "5.5千克每12小时",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "total_power_consumption": "0.58千瓦时每24小时",
+        "energy_efficiency": "一级",
+        "compressor_type": "变频",
+        "noise_level": "38分贝",
+        "dimensions": "622毫米乘565毫米乘1760毫米",
+        "features": [
+          "全金属机身",
+          "经久耐用",
+          "占地小",
+          "环绕式出风",
+          "抗菌净味",
+          "省电",
+          "中门宽幅变温室"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "抽油烟机",
+    "id": "cat_003",
+    "description": "海尔抽油烟机强调强劲吸力与智能清洁，具备顶吸、双吸多种结构，兼顾大风压、低噪音与挥手智控功能，带来高效净烟与便捷清洗体验。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_007",
+        "name": "欧式顶吸抽油烟机",
+        "brand": "海尔",
+        "price": "969元",
+        "model": "CXW-219ET920",
+        "dimensions": "895毫米乘526毫米乘535毫米",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_input_power_of_main_motor": "219瓦",
+        "stir_fry_airflow": "每分钟20立方米",
+        "maximum_static_pressure_for_stir_frying": "420帕",
+        "semi_soundproof_chamber_noise": "64分贝",
+        "grease_separation_efficiency": "大于等于百分之90",
+        "normalized_odor_reduction_efficiency": "大于等于百分之97",
+        "energy_efficiency": "一级",
+        "features": [
+          "大吸力",
+          "强劲风压",
+          "宽域拢烟",
+          "智能感应触碰",
+          "专业自旋洗"
+        ]
+      },
+      {
+        "id": "prod_008",
+        "name": "大嘴 顶侧双吸油烟机",
+        "brand": "海尔",
+        "price": "1549元",
+        "model": "CXW-358-E900C51",
+        "dimensions": "895毫米乘350毫米乘825毫米",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_input_power_of_main_motor": "358瓦",
+        "stir_fry_airflow": "每分钟24立方米",
+        "maximum_static_pressure_for_stir_frying": "480帕",
+        "semi_soundproof_chamber_noise": "68分贝",
+        "grease_separation_efficiency": "大于等于百分之90",
+        "normalized_odor_reduction_efficiency": "大于等于百分之97",
+        "energy_efficiency": "一级",
+        "features": [
+          "大吸力",
+          "大风量",
+          "顶侧双吸结构",
+          "挥手智控",
+          "内外双清洁"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "燃气灶",
+    "id": "cat_004",
+    "description": "海尔燃气灶以高火力与安全防护著称，配备智能熄火、宽频调节与安防系统，采用玻璃面板设计，兼具实用与美观，烹饪更安全高效。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_009",
+        "name": "嵌入式台式双灶头燃气灶",
+        "brand": "海尔",
+        "price": "429元",
+        "model": "JZT-Q235",
+        "rated_pressure": "2000帕",
+        "rated_heat_load": "4.2千瓦",
+        "gas_type": "天然气",
+        "type": "嵌入式",
+        "ignition_method": "脉冲电子点火",
+        "panel_material": "玻璃",
+        "dimensions": "710毫米乘400毫米乘150毫米",
+        "cut_out_size": "630毫米乘330毫米",
+        "net_weight": "9.5千克",
+        "gross_weight": "11.6千克",
+        "connecting_hose_inner_diameter": "9.5毫米",
+        "features": [
+          "大火力",
+          "宽频调节",
+          "一级能效",
+          "智能熄火",
+          "安防系统"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "电视",
+    "id": "cat_005",
+    "description": "海尔智能电视融合高刷显示与AI音画优化，具备4K高清、智能投屏、护眼模式等功能，为家庭带来沉浸式娱乐与智能互联体验。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_010",
+        "name": "智能网络液晶电视机",
+        "brand": "海尔",
+        "price": "1699元",
+        "model": "55H5",
+        "dimensions_with_stand": "1226毫米乘252毫米乘743毫米",
+        "dimensions_without_stand": "1226毫米乘82毫米乘713毫米",
+        "audio_output_power": "2乘20瓦",
+        "screen_refresh_rate": "120赫兹",
+        "energy_efficiency_grade": "二级",
+        "resolution": "3840乘2160",
+        "operating_system": "安卓加优酷",
+        "total_power_consumption": "120瓦",
+        "ram": "2GB",
+        "storage_memory": "32GB",
+        "weight_without_stand": "9.8千克",
+        "weight_with_stand": "9.9千克",
+        "network_connectivity": "有线或无线",
+        "features": [
+          "急速高刷",
+          "智能护眼",
+          "专业级色准",
+          "AI智能音画",
+          "智能投屏"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "洗衣机",
+    "id": "cat_006",
+    "description": "海尔洗衣机注重洁净与智能洗护，拥有大容量、变频节能、双喷淋与防残留技术，支持多模式智能洗涤，打造安静高效、省心洗衣体验。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_011",
+        "name": "滚筒超薄全自动洗衣机",
+        "brand": "海尔",
+        "price": "999元",
+        "model": "EG100MAX29S",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_washing_capacity": "10千克",
+        "rated_spinning_capacity": "10千克",
+        "rated_spin_speed": "每分钟1200转",
+        "washing_noise": "52分贝",
+        "spinning_noise": "68分贝",
+        "energy_efficiency_grade": "一级",
+        "dimensions": "595毫米乘570毫米乘850毫米",
+        "power_consumption": "每个工作周期0.72千瓦时",
+        "water_consumption": "每个工作周期56升",
+        "washing_efficiency_ratio": "1.10",
+        "features": [
+          "超薄省空间",
+          "洁净出色",
+          "平稳洗甩",
+          "智能预约",
+          "冲锋衣防磨损",
+          "强去污"
+        ]
+      },
+      {
+        "id": "prod_012",
+        "name": "滚筒嵌入全自动洗衣机",
+        "brand": "海尔",
+        "price": "1498元",
+        "model": "EG100MATE55",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_washing_capacity": "10千克",
+        "rated_spinning_capacity": "10千克",
+        "rated_spin_speed": "每分钟1000转",
+        "washing_noise": "59分贝",
+        "spinning_noise": "70分贝",
+        "energy_efficiency_grade": "一级",
+        "dimensions": "595毫米乘569毫米乘850毫米",
+        "power_consumption": "每个工作周期0.83千瓦时",
+        "water_consumption": "每个工作周期56升",
+        "washing_efficiency_ratio": "1.08",
+        "features": [
+          "超薄嵌入",
+          "双喷淋防残留",
+          "衬衣专属洗",
+          "智能投放洗衣液",
+          "变频电机，省电",
+          "智能预约"
+        ]
+      },
+      {
+        "id": "prod_013",
+        "name": "滚筒大容量全自动洗衣机",
+        "brand": "海尔",
+        "price": "1999元",
+        "model": "EG100MATE2S",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_washing_capacity": "10千克",
+        "rated_spinning_capacity": "10千克",
+        "rated_spin_speed": "每分钟1200转",
+        "washing_noise": "52分贝",
+        "spinning_noise": "70分贝",
+        "energy_efficiency_grade": "一级",
+        "dimensions": "600毫米乘595毫米乘850毫米",
+        "power_consumption": "每个工作周期0.69千瓦时",
+        "water_consumption": "每个工作周期54升",
+        "washing_efficiency_ratio": "1.08",
+        "features": [
+          "双喷淋防残留",
+          "防霉抗菌材质",
+          "香薰/除菌",
+          "大容量",
+          "弹力筋内筒",
+          "智能预约",
+          "智能预约",
+          "个性洗护，参数可调"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "烘干机",
+    "id": "cat_007",
+    "description": "海尔烘干机采用热泵式高效烘干技术，支持除菌除螨与多种烘干模式，兼具高颜值与低能耗，为家庭提供专业级衣物护理体验。",
+    "is_navigation_available": true,
+    "products": [
+      {
+        "id": "prod_014",
+        "name": "滚筒全自动烘干机",
+        "brand": "海尔",
+        "price": "2787元",
+        "model": "EHG100MATE36S",
+        "rated_voltage": "220伏",
+        "rated_frequency": "50赫兹",
+        "rated_power": "600瓦",
+        "net_weight": "42千克",
+        "drying_capacity": "10千克",
+        "drying_method": "热泵式",
+        "waterproof_rating": "IPX4",
+        "refrigerant": "R134a",
+        "refrigerant_charge": "210克",
+        "noise": "64分贝",
+        "dimensions": "595毫米乘550毫米乘850毫米",
+        "features": [
+          "极简高颜值",
+          "专业热泵烘",
+          "空净级除毛屑",
+          "烘干除菌螨",
+          "羽绒服专烘",
+          "烘被除潮湿"
+        ]
+      }
+    ]
+  }
+]

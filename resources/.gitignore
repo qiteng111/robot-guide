@@ -1,0 +1,10 @@
+# Ignore everything in this directory
+*
+# Except this file
+!.gitignore
+!apis.txt
+!elon*.png
+!noise_yyq.wav
+!person_fact_1000_v1_w_preference.json
+!personality.txt
+!products.json
